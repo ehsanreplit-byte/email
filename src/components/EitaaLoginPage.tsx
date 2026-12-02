@@ -375,7 +375,7 @@ export const EitaaLoginPage: React.FC<EitaaLoginPageProps> = ({
                   id="btn-eitaa-request-contact"
                   onClick={executeRegisterById}
                   disabled={isLoading || isSuccess || isCheckingSession}
-                  className="w-full min-h-[52px] py-3.5 px-6 rounded-2xl bg-gradient-to-r from-orange-500 via-amber-500 to-orange-500 hover:from-orange-600 hover:to-amber-600 active:scale-95 text-white font-black text-base shadow-2xl shadow-orange-500/50 border border-white/50 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-90 backdrop-blur-xs"
+                  className="w-full min-h-[52px] py-3.5 px-6 rounded-2xl bg-gradient-to-r from-green-500 via-emerald-500 to-green-500 hover:from-green-600 hover:to-emerald-600 active:scale-95 text-white font-black text-base shadow-2xl shadow-green-500/50 border border-white/50 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-90 backdrop-blur-xs"
                 >
                   {isCheckingSession ? (
                     <>
